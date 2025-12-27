@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebAidSolution</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="position-relative search-input" id="inputfield">
+            <input type="search" class="form-control pe-5 " placeholder="Search">
+
+            <i id="cross" class="fa-solid fa-xmark position-absolute text-dark top-50 end-0 translate-middle-y me-3"
+                style="cursor:pointer;"></i>
+        </div>
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="assets/images/logo-inner.png" class="img-fluid" alt="brand-logo" width="160">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="ecommerce.html">Services</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Dropdown
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="product.html" >Products</a>
+                        </li>
+                    </ul>
+                    <div class="action d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-magnifying-glass me-4 " id="searchIcon" style="cursor:pointer;"></i>
+                        <button class="btn btn-warning">Request a Demo</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="productHeroimg d-flex flex-column justify-content-center ">
+         <div class="product-overlay"></div>
+        <div class="container productherotext">
+            <p class="text-white fw-bold " style="font-size: clamp(22px, 5vw, 55px);">
+                Ecommerce Development Services
+            </p>
+            <div class="d-flex align-items-center gap-2">
+                <a href="index.html" class="text-decoration-none text-white fw-semibold">Home</a>
+
+                <span class="text-white">|</span>
+
+                <a href="ecommerce.html" class="text-decoration-none fw-semibold" style="color: #42545e;">Services</a>
+            </div>
+        </div>
+
+    </section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- ✅ LEFT SIDEBAR -->
+      <aside class="col-lg-3">
+
+        <!-- Prospectus -->
+        <div class="bg-white rounded-3 shadow-sm p-3 mb-4">
+          <h5 class="fw-bold mb-3">Prospectus</h5>
+
+          <a href="#" class="d-flex align-items-center gap-3 text-decoration-none bg-light rounded-3 p-2">
+            <span class="bg-dark text-white rounded-2 d-flex justify-content-center align-items-center"
+              style="width:42px;height:42px;">
+              <i class="fa-solid fa-file-pdf"></i>
+            </span>
+            <span class=" fw-semibold text-dark">Download.pdf</span>
+          </a>
+        </div>
+
+        <!-- Demo Video -->
+        <div class="bg-white rounded-3 shadow-sm p-3 mb-4">
+          <h5 class="fw-bold mb-0">Demo Video</h5>
+        </div>
+
+        <!-- Our Services -->
+        <div class="bg-white rounded-3 shadow-sm p-3 mb-4">
+          <h5 class="fw-bold mb-3">Our Services</h5>
+
+          <ul class="list-unstyled mb-0 sidebar-links">
+            <li><a href="#" class="d-flex justify-content-between align-items-center">Web Design & Development <i
+                  class="fa-solid fa-angle-right"></i></a></li>
+            <li><a href="#" class="d-flex justify-content-between align-items-center">Custom Software Development <i
+                  class="fa-solid fa-angle-right"></i></a></li>
+            <li><a href="#" class="d-flex justify-content-between align-items-center">ERP Software Development <i
+                  class="fa-solid fa-angle-right"></i></a></li>
+            <li><a href="#" class="d-flex justify-content-between align-items-center">Mobile Apps Development <i
+                  class="fa-solid fa-angle-right"></i></a></li>
+          </ul>
+        </div>
+
+        <!-- Help Card -->
+        <div class="help-card rounded-3 shadow-sm p-4 text-white mb-4">
+          <div class="d-flex justify-content-center mb-3">
+            <span class="help-icon">
+              <i class="fa-solid fa-headset"></i>
+            </span>
+          </div>
+
+          <h5 class="fw-bold text-center">How Can We Help?</h5>
+
+          <div class="text-center mt-3 ">
+            <p class="mb-1"><i class="fa-solid fa-phone me-2"></i>01792-017302</p>
+            <p class="mb-0"><i class="fa-solid fa-envelope me-2"></i>contact@ordevs.com</p>
+          </div>
+        </div>
+
+        <!-- Logo -->
+        <div class="bg-white rounded-3 shadow-sm p-3 text-center">
+          <img src="assets/images/support.jpg" class="img-fluid" style="max-width:180px;" alt="logo">
+        </div>
+
+      </aside>
+
+
+      <!-- ✅ RIGHT CONTENT -->
+      <div class="col-lg-9">
+
+        <!-- Modules Pills -->
+        <div class="text-center mb-4">
+          <h4 class="fw-bold mb-3">MODULES</h4>
+
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <span class="module-pill">Admission</span>
+            <span class="module-pill">Accounts</span>
+            <span class="module-pill">HR & Payroll</span>
+            <span class="module-pill">Attendance</span>
+            <span class="module-pill">Students Finance</span>
+            <span class="module-pill">Administration</span>
+            <span class="module-pill">Examination</span>
+            <span class="module-pill">Expenses</span>
+            <span class="module-pill">Multi-Campus</span>
+            <span class="module-pill">Results & Certificate</span>
+            <span class="module-pill">Financial Reports</span>
+            <span class="module-pill">Library & Transport</span>
+          </div>
+        </div>
+
+
+        <!-- ✅ Module Sections -->
+        <!-- Admission -->
+        <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Admission & Student Management</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Student Admission</li>
+                <li>Student Information Management</li>
+                <li>Class Wise Student Records</li>
+                <li>Student Profile (Academic)</li>
+                <li>Student Ledger (Financial)</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/image_1.jpg" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- Attendance -->
+        <h5 class="fw-bold text-center mb-3">Attendance</h5>
+        <div class="row g-4 mb-4 align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="assets/images/image_2.jpg" class="img-fluid rounded-3 shadow-sm" alt="">
+          </div>
+          <div class="col-md-6 module">
+            <ul class="mb-0 ">
+              <li>Daily Attendance (Manual / Digital)</li>
+              <li>RFID/Biometrics Integration</li>
+              <li>Attendance From Mobile or Manual Entry</li>
+              <li>SMS Notification (Present/Absent)</li>
+              <li>Attendance Report (class-wise/date-wise/monthly)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Examination -->
+        <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Examination</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Exam Creation (Term-wise: Half-Yearly, Final, Test etc.)</li>
+                <li>Admit Card Print</li>
+                <li>Exam Schedule and Seat Plan</li>
+                <li>Marks Entry (subject-wise, component-wise: MCQ, CQ, Practical)</li>
+                <li>Grade Calculation (GPA/CGPA)</li>
+                <li>Marksheet</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/image_9.jpg" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <h5 class="fw-bold text-center mb-3">Results & Certificate</h5>
+        <div class="row g-4 mb-4 align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="assets/images/image_3.jpg" class="img-fluid rounded-3 shadow-sm" alt="">
+          </div>
+          <div class="col-md-6 module">
+            <ul class="mb-0 ">
+              <li>Report Card / Marksheet Generation (PDF)</li>
+              <li>Position & Ranking</li>
+              <li>Subject Fail & Pass/Fail Status</li>
+              <li>Certificate</li>
+              <li>Testimonials</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accounts -->
+        <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Accounts</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Fees Collection</li>
+                <li>Expense Entry</li>
+                <li>Salary Pay</li>
+                <li>Income/Expense Sheet</li>
+                <li>Accounting Reports</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/image_7.jpg" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- Students Finance -->
+        <h5 class="fw-bold text-center mb-3">Students Finance</h5>
+        <div class="row g-4 mb-4 align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="assets/images/Student-finance.png" class="img-fluid rounded-3 shadow-sm" alt="">
+          </div>
+          <div class="col-md-6 module">
+            <ul class="mb-0 ">
+              <li>Student wise Cost Package</li>
+              <li>Fee Waivers & Discounts</li>
+              <li>Student Financial Ledger</li>
+              <li>Online Payment Receive</li>
+              <li>Late Fee Management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Administration -->
+        <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Administration</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Admin Portal</li>
+                <li>Access Control</li>
+                <li>User Role & Permission Settings</li>
+                <li>Investment & Shareholder Management</li>
+                <li>System Configuration</li>
+                <li>Notification Management</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/administration.png" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- HR -->
+        <h5 class="fw-bold text-center mb-3">HR & Payroll</h5>
+        <div class="row g-4 mb-4 align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="assets/images/hr.jpg" class="img-fluid rounded-3 shadow-sm" alt="">
+          </div>
+          <div class="col-md-6 module">
+            <ul class="mb-0 ">
+              <li>Employee Records</li>
+              <li>Recruitment and Onboarding</li>
+              <li>Performance Management</li>
+              <li>Teachers Attendance</li>
+              <li>Leave Application</li>
+              <li>Leave Management</li>
+              <li>Salary Sheet</li>
+              <li>Payroll, Pay Slip</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Multi Campus --> 
+           <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Multi-Campus</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Multi-Campus Management Features</li>
+                <li>Central Accounts for Multi Campus</li>
+                <li>User Roles and Permissions</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/multi-campus.jpg" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+
+<!-- Library Management -->
+            <h5 class="fw-bold text-center mb-3">Library Management</h5>
+        <div class="row g-4 mb-4 align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="assets/images/hr.jpg" class="img-fluid rounded-3 shadow-sm" alt="">
+          </div>
+          <div class="col-md-6 module">
+            <ul class="mb-0 ">
+              <li>Employee Records</li>
+              <li>Recruitment and Onboarding</li>
+              <li>Performance Management</li>
+              <li>Teachers Attendance</li>
+              <li>Leave Application</li>
+              <li>Leave Management</li>
+              <li>Salary Sheet</li>
+              <li>Payroll, Pay Slip</li>
+            </ul>
+          </div>
+        </div>
+<!-- Transport Management -->
+        <div class="module-box mb-4">
+          <h5 class="fw-bold text-center mb-3">Transport Management</h5>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <ul class="mb-0 ">
+                <li>Admin Portal</li>
+                <li>Access Control</li>
+                <li>User Role & Permission Settings</li>
+                <li>Investment & Shareholder Management</li>
+                <li>System Configuration</li>
+                <li>Notification Management</li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="assets/images/transportation.png" class="img-fluid rounded-3" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <footer class="footer-section text-white pt-5">
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- ✅ Column 1: Logo + About -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="#" class="d-inline-block mb-3">
+                        <img src="/assets/images/logo-inner.png" alt="logo" height="40">
+                    </a>
+
+                    <p class=" text-light opacity-75">
+                        orDevs Technologies, a software development agency that empower your business.
+                        Unlock superior software solutions with us.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="d-flex gap-2 mt-3">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- ✅ Column 2: Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Our Services</h5>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="#">Web Design & Development</a></li>
+                        <li><a href="#">Ecommerce Development</a></li>
+                        <li><a href="#">Software Development</a></li>
+                        <li><a href="#">Mobile App Development</a></li>
+                    </ul>
+                </div>
+
+                <!-- ✅ Column 3: Products -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Our Products</h5>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="#">Hospital ERP Software</a></li>
+                        <li><a href="#">Business ERP Software</a></li>
+                        <li><a href="#">School Management Software</a></li>
+                        <li><a href="#">Bornomala</a></li>
+                        <li><a href="#">Ecommerce Solution - StoreBuilder</a></li>
+                    </ul>
+                </div>
+
+                <!-- ✅ Column 4: Contacts -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contacts</h5>
+
+                    <ul class="list-unstyled footer-contact ">
+
+                        <li class="d-flex gap-2 mb-3">
+                            <span class="contact-icon"><i class="fas fa-location-dot"></i></span>
+                            <span>
+                                Office: H#32, R#29, Pallabi R/A, Mirpur-12, Dhaka-1216.
+                            </span>
+                        </li>
+
+                        <li class="d-flex gap-2 mb-3">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span>
+                                Mobile/Whatsapp <br>
+                                <a href="tel:+8801794694159" class="text-white text-decoration-none">+880
+                                    1794-694159</a>
+                            </span>
+                        </li>
+
+                        <li class="d-flex gap-2">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span>
+                                Mail Us <br>
+                                <a href="mailto:contact@ordevs.com"
+                                    class="text-white text-decoration-none">contact@ordevs.com</a>
+                            </span>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ✅ Bottom Bar -->
+        <div class="footer-bottom text-center py-3 mt-4">
+            < class="text-light opacity-75">
+                © 2025 Designed and Developed by <span class="text-warning fw-semibold">orDevs.</span>
+            </>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>
